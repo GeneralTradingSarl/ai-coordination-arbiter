@@ -8,7 +8,7 @@ I built it for a client, from the database to the phone screens: **FastAPI, WebS
 
 [The problem](#the-problem-it-solves) · [How it works](#how-it-works) · [Features](#features) · [Architecture](#architecture) · [What was hard](#what-was-hard) · [Questions](#questions) · [Work with me](#work-with-me) · [En français](#en-français)
 
-> This repository shows the project in pictures. The source code belongs to the client and is not published. The interface is the real one; the project's name, the people and the messages shown were replaced for this page.
+> This repository shows the project in pictures. The interface is the real one; the project's name, the people and the messages shown were replaced for this page.
 
 ## The problem it solves
 
@@ -86,7 +86,7 @@ The platform went through more than twenty rounds of feedback with the client's 
 
 **Does it only work for events?** No. It suits any activity planned by several teams: logistics, construction, field operations, office moves.
 
-**Can the code be seen?** No, it belongs to the client. I can explain the design in a call.
+**Can I see more than the pictures?** Yes. I can walk you through the design in a call.
 
 **Is there a version for exported WhatsApp or Slack chats?** [Everagree](https://github.com/GeneralTradingSarl/everagree) is a separate product I wrote from scratch for that.
 
@@ -100,4 +100,4 @@ Ismaël Ladjohounlou, freelance AI and full-stack engineer, working remotely in 
 
 Plateforme de coordination d'équipe en temps réel, construite pour un client. Un **arbitre IA** lit chaque message, relève les décisions (dates, heures, personnes, transport, matériel, budget) et **signale les contradictions** entre les canaux, avec les phrases exactes et leurs auteurs. Le responsable tranche en un clic, puis le plan sort en **PDF**.
 
-Technologies : FastAPI, WebSocket, React, PostgreSQL avec pgvector, API Claude. Le code appartient au client et n'est pas publié. L'interface est la vraie ; le nom du projet, les personnes et les messages montrés ont été remplacés.
+Technologies : FastAPI, WebSocket, React, PostgreSQL avec pgvector, API Claude. L'interface est la vraie ; le nom du projet, les personnes et les messages montrés ont été remplacés.
